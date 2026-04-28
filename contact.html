@@ -1,0 +1,83 @@
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Watch Delivery Form</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="style.css">
+<style>
+    body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        background: url("https://images.unsplash.com/photo-1523275335684-37898b6baf30")
+        no-repeat center center/cover;
+        height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .form-box {
+        background: rgba(0,0,0,0.8);
+        padding: 30px;
+        width: 350px;
+        border-radius: 10px;
+        color: white;
+        box-shadow: 0 0 15px gold;
+    }
+
+    .form-box h2 {
+        text-align: center;
+        color: gold;
+        margin-bottom: 20px;
+    }
+
+    input, textarea, select {
+        width: 100%;
+        padding: 10px;
+        margin: 8px 0;
+        border: none;
+        border-radius: 5px;
+        outline: none;
+    }
+
+    textarea {
+        resize: none;
+        height: 70px;
+    }
+
+    button {
+        width: 100%;
+        padding: 10px;
+        background: gold;
+        border: none;
+        font-weight: bold;
+        cursor: pointer;
+        margin-top: 10px;
+    }
+
+    button:hover {
+        background: white;
+    }</style>
+</head>
+<body>
+
+<div class="form-box">
+    <h2>Watch Delivery Form</h2>
+
+    <form>
+        <input type="text" placeholder="Full Name" required>
+        <input type="tel" placeholder="Mobile Number" required>
+        <input type="email" placeholder="Email Address" required>
+
+        
+        <textarea placeholder="Delivery Address" required></textarea>
+
+        <button type="submit">Place Order</button>
+    </form>
+</div>
+<footer>
+
+</footer>
+
+</body>
+</html>
